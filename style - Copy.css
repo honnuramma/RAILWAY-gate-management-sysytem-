@@ -1,0 +1,72 @@
+body{
+text-align:center;
+font-family:Arial;
+background:#eef;
+}
+
+h1{
+background:black;
+color:white;
+padding:15px;
+}
+
+select{
+padding:10px;
+font-size:16px;
+margin:20px;
+}
+
+#result{
+font-size:22px;
+margin-top:20px;
+}.track{
+width:100%;
+height:120px;
+background:#999;
+margin-top:50px;
+position:relative;
+}
+
+.train{
+font-size:50px;
+position:absolute;
+left:-100px;
+top:30px;
+transition:3s;
+}
+
+.gate{
+width:200px;
+height:10px;
+background:red;
+position:absolute;
+top:0;
+left:45%;
+transform-origin:left;
+transition:1s;
+}body {
+  font-family: Arial;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  padding: 20px;
+}
+
+input, button {
+  width: 100%;
+  padding: 10px;
+  margin: 5px 0;
+}
+
+@media (min-width: 768px) {
+  .form-row {
+    display: flex;
+    gap: 10px;
+  }
+
+  .form-row input {
+    width: 33%;
+  }
+}

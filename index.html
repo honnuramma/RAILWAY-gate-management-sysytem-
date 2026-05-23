@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Railway Gate System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>🚆 Railway Gate Management System</h1>
+
+<h2>Select Location:</h2>
+
+<select id="location" onchange="checkStatus()">
+<option value="">--Select Place--</option>
+<option value="bangalore">Bangalore Gate</option>
+<option value="mysore">Mysore Gate</option>
+<option value="ballari">Ballari Gate</option>
+</select>
+
+<h2 id="result">Gate Status: --</h2>
+
+<script src="script.js"></script>
+
+</body>
+</html><div class="track">
+
+  <div class="gate" id="gate"></div>
+
+  <div class="train" id="train">
+    🚆
+  </div>
+
+</div><button onclick="closeGate()">Train Approaching</button>
+<button onclick="openGate()">Train Passed</button><meta name="viewport" content="width=device-width, initial-scale=1.0"><h2>Login</h2>
+<form id="loginForm">
+  <input type="text" id="username" placeholder="Username" required />
+  <input type="password" id="password" placeholder="Password" required />
+  <button type="submit">Login</button>
+</form><h2>Train Route Map</h2>
+<iframe
+  src="https://www.google.com/maps?q=bangalore&output=embed"
+  width="100%"
+  height="300"
+  style="border:0;">
+</iframe><script src="script.js"></script><form id="trainForm">
+  <input type="text" id="name" placeholder="Train Name" />
+  <input type="text" id="from" placeholder="From" />
+  <input type="text" id="to" placeholder="To" />
+  <button type="submit">Add Train</button>
+</form>
+<script src="http://localhost:3000/socket.io/socket.io.js"></script>
+<script src="script.js"></script><h2>Add Railway Gate</h2>
+
+<input type="text" id="placeInput" placeholder="Enter place name">
+<button onclick="addPlace()">Add</button>
+
+<hr>
+
+<h2>Gate Status</h2>
+<div id="gateList"></div>
